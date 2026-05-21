@@ -23,6 +23,14 @@ STMicroelectronics is treated as a serious wide-bandgap contender whose current 
 - In 650V GaN, the article says STM has a competitive part in development but is not yet at the level of [[texas-instruments]] or [[navitas]].
 - This makes STM a useful “credible runner-up” profile rather than the cleanest top-pick in the piece.
 
+## Market snapshot
+- Ticker bazowy: `STM US`
+- Yahoo symbol: `STM`
+- Dzisiejsza zmiana: `+6.04%` (`+3.70`)
+- Ostatnia cena: `64.93 USD`
+- 52-tyg. range: `21.11` – `65.31 USD`
+- Data snapshotu: `2026-05-21`
+
 ## Related pages
 - [[ai-power-supply-chain-inheritance]]
 - [[high-voltage-low-competence]]

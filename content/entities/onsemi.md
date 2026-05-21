@@ -23,6 +23,14 @@ onsemi appears in the wiki as one of the diversified power-semiconductor supplie
 - That framing suggests onsemi still matters to the theme, but more as a credible diversified supplier than as the cleanest technical winner.
 - The broader implication is that AI power re-rating may lift several SiC vendors even if leadership remains concentrated.
 
+## Market snapshot
+- Ticker bazowy: `ON US`
+- Yahoo symbol: `ON`
+- Dzisiejsza zmiana: `+3.95%` (`+4.19`)
+- Ostatnia cena: `110.21 USD`
+- 52-tyg. range: `40.62` – `119.10 USD`
+- Data snapshotu: `2026-05-21`
+
 ## Related pages
 - [[ai-power-supply-chain-inheritance]]
 - [[high-voltage-low-competence]]

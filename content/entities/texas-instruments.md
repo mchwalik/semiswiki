@@ -23,6 +23,14 @@ Texas Instruments already mattered in the wiki as a diversified analog-and-power
 - TI is highlighted for integrating negative-gate-drive handling and other gate-driver complexity into the same package as the GaN FET.
 - The broader lesson is that implementation simplicity and protection features can matter as much as transistor physics in real customer adoption.
 
+## Market snapshot
+- Ticker bazowy: `TXN US`
+- Yahoo symbol: `TXN`
+- Dzisiejsza zmiana: `+0.85%` (`+2.57`)
+- Ostatnia cena: `304.88 USD`
+- 52-tyg. range: `152.73` – `310.29 USD`
+- Data snapshotu: `2026-05-21`
+
 ## Related pages
 - [[ai-power-supply-chain-inheritance]]
 - [[high-voltage-low-competence]]

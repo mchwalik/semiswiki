@@ -6,7 +6,7 @@ publish: true
 # Catalog
 
 Last updated: 2026-05-21
-Total pages: 289
+Total pages: 296
 
 ## Entities
 - [[academy-sports-outdoors]] — Academy Sports is presented as a regionally advantaged sporting-goods retailer that could benefit from the World Cup through its strong footprint in the American South, especially Texas, where youth-soccer participation and event spillover may reinforce demand.
@@ -24,6 +24,7 @@ Total pages: 289
 - [[amer-sports]] — Amer Sports (AS US) appears in the report as a concrete company expression of the girlfriend index, tying the name to the cultural-consumption framework centered on female consumer momentum and aspirational brands.
 - [[amkor]] — Amkor is presented as a beneficiary of lower-value but still technically advanced packaging work that may be pushed outward as Intel and TSMC reserve premium internal capacity for their highest-priority AI programs.
 - [[ansys]] — Ansys enters the wiki as a strategic simulation-software asset tied to the Synopsys setup, mainly through integration uncertainty and the broader software-stack importance around chip and system design workflows.
+- [[abb]] — ABB appears in the semis memo as one of the traditional transformer and grid-modernization incumbents racing to commercialize solid-state-transformer and related medium-voltage power products for AI-era data-center buildouts.
 - [[antofagasta]] — Antofagasta is included among the copper-sensitive names that benefit when the market rediscovers how slow, expensive, and politically constrained new mine supply can be.
 - [[applied-materials]] — Applied Materials appears as a major equipment enabler for advanced packaging and hybrid-bonding workflows, making it a natural entity bridge between backend complexity and the broader AI hardware buildout.
 - [[applied-optoelectronics]] — Applied Optoelectronics appears in the optics memo as part of the current generation of transceiver and connectivity winners exposed to AI-networking demand.
@@ -78,6 +79,7 @@ Total pages: 289
 - [[dynamic-electronics]] — Dynamic Electronics (3205 TT) appears in the report as a concrete company expression of ai materials, tying the name to the substrate, PCB, and specialty-material layer that quietly enables AI hardware scaling.
 - [[e-on]] — E.ON appears as another primary European-utility outperformer in a friendlier gas and grid environment, offering exposure to lower volatility, better energy economics, and a less punitive policy backdrop.
 - [[elevra-lithium]] — Elevra Lithium (ELV AU) appears in the report as a concrete company expression of post-traumatic supply disorder, tying the name to the cyclical rebound framework built around industries that have already been through a severe supply-demand washout.
+- [[eaton]] — Eaton is one of the major public-market incumbents in grid-facing and data-center power infrastructure, appearing in the memo as part of the solid-state-transformer and medium-voltage modernization basket rather than as a pure semiconductor name.
 - [[enel]] — Enel is presented as a primary European-utility beneficiary if gas and power-market conditions normalize, with lower volatility and better spark spreads improving earnings visibility and balance-sheet flexibility.
 - [[enova-international]] — Enova International appears as an online non-prime lender inside the liquidity basket, making it a more direct credit-risk expression of the theme.
 - [[esco-technologies]] — ESCO Technologies shows up in the naval shipbuilding basket as a defense-and-industrial supplier whose systems exposure makes it a second-order beneficiary of maritime and naval spend.
@@ -94,6 +96,7 @@ Total pages: 289
 - [[fox-factory]] — Fox Factory (FOXF US) appears in the report as a concrete company expression of bread and circuses, tying the name to the view that lower-income relief and event spending can unlock selective consumer splurge behavior.
 - [[fraport]] — Fraport appears under cyclical/project names within the hawkish-ECB sleeve, linking airport and travel infrastructure to European financing conditions.
 - [[freeport-mcmoran]] — Freeport-McMoRan is cited as a copper-linked beneficiary of a regime where major new supply is difficult and expensive to bring online, making existing scale assets more valuable over time.
+- [[ge-vernova]] — GE Vernova appears in the semis memo as one of the traditional grid and transformer incumbents positioning for the solid-state-transformer and medium-voltage conversion wave that could accompany AI data-center expansion.
 - [[furukawa-electric]] — Furukawa Electric (5801 JP) appears in the report as a concrete company expression of ai materials, tying the name to the substrate, PCB, and specialty-material layer that quietly enables AI hardware scaling.
 - [[furuno]] — Furuno appears in the naval shipbuilding basket as a maritime electronics and navigation supplier, highlighting the sensor-and-systems layer of the shipbuilding theme.
 - [[ganfeng]] — Ganfeng Lithium (1772 HK) appears in the report as a concrete company expression of post-traumatic supply disorder, tying the name to the cyclical rebound framework built around industries that have already been through a severe supply-demand washout.
@@ -148,6 +151,7 @@ Total pages: 289
 - [[magna]] — Magna (MGA US) appears in the report as a concrete company expression of next gen autonomous, tying the name to the autonomy stack spanning EV challengers, robotaxi enablement, and adjacent manufacturing partners.
 - [[mda]] — MDA appears in the orbital-logistics sleeve as a space-infrastructure and systems expression of the moonshot basket.
 - [[mediaalpha]] — MediaAlpha is presented as a sub-scale but highly cyclical insurance-marketing beneficiary whose revenue could accelerate sharply if carriers shift from margin harvest to customer acquisition.
+- [[monolithic-power-systems]] — Monolithic Power Systems is presented in the semis memo as the incumbent AI VRM leader tied to Nvidia reference designs, making it one of the clearest pure-play expressions of downstream motherboard-level power delivery as GPU current draw explodes.
 - [[mediatek]] — MediaTek (2454 TT) appears in the report as a concrete company expression of inference on device, tying the name to the view that local and edge inference will matter as much as cloud inference in the next phase of AI adoption.
 - [[mengniu-dairy]] — Mengniu Dairy is included as a wildcard World Cup-related sponsor name, with the memo noting that its global sponsorship profile and inexpensive cash-flow multiple make it an offbeat way to express event-driven brand exposure.
 - [[mentor]] — Mentor Graphics appears in the report as a notable private or non-core-listed company linked to synopsys, making it relevant to the single-name software and EDA thesis around chip complexity, verification, and simulation.
@@ -186,6 +190,7 @@ Total pages: 289
 - [[quinstreet]] — QuinStreet is included among the core insurance-marketing platforms expected to benefit disproportionately if 2026 becomes a peak acquisition year for carriers and lead buyers.
 - [[raiffeisen-bank-international]] — Raiffeisen Bank International is used as a deep-value geopolitical special situation tied to the possibility that Russia-Ukraine outcomes or sanctions dynamics eventually move away from the most punitive current assumptions.
 - [[ralph-lauren]] — Ralph Lauren (RL US) appears in the report as a concrete company expression of the girlfriend index, tying the name to the cultural-consumption framework centered on female consumer momentum and aspirational brands.
+- [[renesas]] — Renesas is presented in the semis memo as a meaningful AI VRM and GaN-power participant, with the note highlighting its move into GaN-based VRM topologies via the Transphorm acquisition.
 - [[rci-hospitality]] — RCI Hospitality (RICK US) appears in the report as a concrete company expression of bread and circuses, tying the name to the view that lower-income relief and event spending can unlock selective consumer splurge behavior.
 - [[redwire]] — Redwire appears in the Space Supply Chain basket as a direct orbital-logistics and in-space-manufacturing infrastructure expression of the moonshot thesis.
 - [[resonac]] — Resonac is shown in the uploaded PDF as a focal AI-materials name whose portfolio spans semiconductor front-end gases and slurries, back-end packaging materials, and silicon-carbide-related device solutions, making it a concrete upstream expression of the AI materials thesis.
@@ -198,6 +203,7 @@ Total pages: 289
 - [[rolls-royce]] — Rolls-Royce appears in the basket as a propulsion and power-systems beneficiary of renewed naval and maritime capital spending.
 - [[rwe]] — RWE (RWE GR) appears in the report as a concrete company expression of long european utilities, tying the name to the power-market and rate-divergence setup around European utilities and related beneficiaries.
 - [[samsung-heavy-industries]] — Samsung Heavy Industries appears in the basket as another major Korean yard exposure, supporting the idea that strategic maritime capacity is constrained and valuable.
+- [[schneider-electric]] — Schneider Electric is included in the semis memo’s cohort of transformer, switchgear, and power-management incumbents working toward solid-state-transformer and related AI data-center power opportunities.
 - [[sf-express]] — SF Express (6936 HK) appears in the report as a concrete company expression of china trades, tying the name to the basket of anti-involution, logistics, property-service, lifestyle, and domestic-tech names tied to a changing China setup.
 - [[siemens-energy]] — Siemens Energy (ENR GR) appears in the report as a concrete company expression of post-traumatic supply disorder, tying the name to the cyclical rebound framework built around industries that have already been through a severe supply-demand washout.
 - [[sims-ltd]] — Sims Ltd (SGM AU) appears in the report as a concrete company expression of all chips go to heaven, tying the name to the recycling and salvage angle created by AI-era hardware churn.
@@ -216,6 +222,7 @@ Total pages: 289
 - [[taalas]] — Taalas appears in the report as a notable private or non-core-listed company linked to agentic utilities, making it relevant to the idea that always-on agents create a new software utility layer and new bottlenecks.
 - [[taiyo-hd]] — Taiyo HD (4626 JP) appears in the report as a concrete company expression of ai materials, tying the name to the substrate, PCB, and specialty-material layer that quietly enables AI hardware scaling.
 - [[telecom-italia]] — Telecom Italia appears in the levered-duration sleeve as a debt-heavy European telecom expression of the macro divergence trade.
+- [[vicor]] — Vicor is framed in the semis memo as an alternative-topology AI power name pushing factorized power architecture and vertical power delivery, with increasing relevance as conventional VRM approaches run into physical limits at very high GPU current density.
 - [[texas-instruments]] — Texas Instruments already mattered in the wiki as a diversified analog-and-power name showing pricing discipline during the AI power upcycle, and the new article strengthens that profile by ranking TI as a leader in 650V GaN because of integrated driver and protection features.
 - [[textron]] — Textron appears in the New Shipbuilders sleeve as an aerospace-and-industrial manufacturing beneficiary of broader space-supply-chain investment.
 - [[tfi-international]] — TFI International (TFII US) appears in the report as a concrete company expression of post-traumatic supply disorder, tying the name to the cyclical rebound framework built around industries that have already been through a severe supply-demand washout.

@@ -23,6 +23,14 @@ Navitas is framed in the article as one of the strongest public GaN exposures, e
 - The article argues Navitas benefits from integrated protection, negative-gate-drive handling, and simpler customer implementation.
 - At the same time, the piece is openly skeptical of Navitas’s SiC competitiveness versus [[infineon]], [[stmicroelectronics]], [[wolfspeed]], and [[onsemi]].
 
+## Market snapshot
+- Ticker bazowy: `NVTS US`
+- Yahoo symbol: `NVTS`
+- Dzisiejsza zmiana: `+18.32%` (`+3.56`)
+- Ostatnia cena: `22.99 USD`
+- 52-tyg. range: `4.03` – `23.82 USD`
+- Data snapshotu: `2026-05-21`
+
 ## Related pages
 - [[ai-power-supply-chain-inheritance]]
 - [[high-voltage-low-competence]]

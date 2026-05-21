@@ -16,6 +16,7 @@ This article is a deep, opinionated walkthrough of high-voltage power semiconduc
 ## What it adds to the wiki
 - Sharpens [[ai-power-supply-chain-inheritance]] by arguing that AI power demand is not just inheriting EV capacity, but may also restore pricing power to the best wide-bandgap vendors.
 - Adds a much more explicit competitive map across vendors such as [[infineon]], [[navitas]], [[texas-instruments]], [[stmicroelectronics]], [[onsemi]], and [[wolfspeed]].
+- Complements the earlier semis memo by giving a better conceptual bridge from device winners to downstream VRM names like [[monolithic-power-systems]], [[vicor]], [[renesas]] and grid-edge incumbents like [[eaton]], [[abb]], [[schneider-electric]], and [[ge-vernova]].
 - Strengthens the solid-state-transformer branch of the thesis by arguing that very-high-voltage SiC devices could simplify grid-facing conversion.
 
 ## Key takeaways

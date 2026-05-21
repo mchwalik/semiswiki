@@ -23,6 +23,14 @@ Infineon is presented in the new power-semis article as the broad silicon-carbid
 - The article also gives Infineon the edge in 1700-2000V SiC via its 2000V part.
 - On the GaN side, the piece treats Infineon as credible but behind [[texas-instruments]] and [[navitas]] because those vendors integrate more of the painful driver and protection circuitry.
 
+## Market snapshot
+- Ticker bazowy: `IFX GR`
+- Yahoo symbol: `IFX.DE`
+- Dzisiejsza zmiana: `+5.11%` (`+3.30`)
+- Ostatnia cena: `67.94 EUR`
+- 52-tyg. range: `30.82` – `68.74 EUR`
+- Data snapshotu: `2026-05-21`
+
 ## Related pages
 - [[ai-power-supply-chain-inheritance]]
 - [[high-voltage-low-competence]]

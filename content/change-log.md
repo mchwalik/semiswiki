@@ -565,3 +565,27 @@ publish: true
   - Added a more explicit SiC-versus-GaN competitive map, with company-level profiles for newly recurring power-semi names.
   - Extended the existing AI power thesis from “capacity inheritance” toward a quality-and-integration framework covering efficiency, driver protection, and solid-state-transformer optionality.
   - Total tracked pages increased to 289.
+
+## [2026-05-21] enrich | Market snapshots and second-wave power entities
+- Wiki pages created:
+  - entities/monolithic-power-systems.md
+  - entities/vicor.md
+  - entities/renesas.md
+  - entities/eaton.md
+  - entities/abb.md
+  - entities/schneider-electric.md
+  - entities/ge-vernova.md
+- Wiki pages updated:
+  - entities/infineon.md
+  - entities/navitas.md
+  - entities/onsemi.md
+  - entities/stmicroelectronics.md
+  - entities/texas-instruments.md
+  - entities/rohm.md
+  - concepts/ai-power-supply-chain-inheritance.md
+  - summaries/high-voltage-low-competence.md
+  - index.md
+- Notes:
+  - Added static market snapshots only for high-confidence ticker mappings in the power-semis and power-infrastructure subset.
+  - Expanded the company layer downward into AI VRMs and outward into solid-state-transformer/grid incumbents.
+  - Total tracked pages increased to 296.

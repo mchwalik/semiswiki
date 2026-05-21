@@ -17,6 +17,7 @@ This thesis argues that next-generation AI data-center power architecture is inh
 - AI capex can absorb supply originally built for struggling EV/solar cohorts.
 - Suppliers still valued on weak auto/industrial demand may re-rate as AI beneficiaries, especially names like [[wolfspeed]] and [[axcelis-technologies]].
 - The opportunity spans rack-external power systems, wide-bandgap semis, VRMs, and medium-voltage infrastructure.
+- The company layer now spans both device winners and systems integrators, from [[infineon]]/[[navitas]]/[[texas-instruments]] to [[monolithic-power-systems]], [[vicor]], [[renesas]], [[eaton]], [[abb]], [[schneider-electric]], and [[ge-vernova]].
 
 ## Key claims
 - 800V DC is presented as the practical path to 600kW-class racks.
@@ -43,3 +44,5 @@ This thesis argues that next-generation AI data-center power architecture is inh
 - [[rating-ai-supply-chain-bottlenecks]] adds the grid-side solid-state-transformer angle.
 - [[high-voltage-low-competence]] adds a much more explicit vendor-quality and device-ranking layer.
 - [[infineon]], [[navitas]], [[texas-instruments]], [[stmicroelectronics]], and [[onsemi]] extend the company layer around this power thesis.
+- [[monolithic-power-systems]], [[vicor]], and [[renesas]] cover the downstream AI VRM layer.
+- [[eaton]], [[abb]], [[schneider-electric]], and [[ge-vernova]] cover the grid-edge and solid-state-transformer infrastructure layer.
