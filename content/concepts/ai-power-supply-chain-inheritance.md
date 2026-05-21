@@ -1,10 +1,10 @@
 ---
 title: AI Power Supply-Chain Inheritance
 created: 2026-05-12
-updated: '2026-05-15'
+updated: '2026-05-21'
 type: concept
 tags: [ai-infrastructure, semiconductors, power, supply-chain, thesis, public-equities]
-sources: [raw/articles/semis-memo-supply-chain.md, raw/articles/rating-ai-supply-chain-bottlenecks-irrational-analysis-interview.md]
+sources: [raw/articles/semis-memo-supply-chain.md, raw/articles/rating-ai-supply-chain-bottlenecks-irrational-analysis-interview.md, raw/articles/high-voltage-low-competence.md]
 confidence: medium
 contested: false
 contradictions: []
@@ -23,6 +23,8 @@ This thesis argues that next-generation AI data-center power architecture is inh
 - SiC is favored in front-end conversion and GaN in high-frequency downstream conversion.
 - Solid-state transformers could become a new bottleneck and upside vector.
 - VRM content per GPU keeps rising with higher TDP and current density.
+- The new article adds a more selective claim: AI power may shift the market from EV-style oversupply into a quality-based pricing regime where efficiency, footprint, and protection features matter more than cheapest silicon.
+- It also argues the real commercial comparison is not “SiC or GaN forever” but which voltage class and control architecture best fit each conversion stage.
 
 ## Interview update: outside-the-datacenter power stack
 - The new interview pushes the thesis further upstream by arguing that the most interesting power opportunity may sit between the grid and the data center, not only inside the rack.
@@ -39,3 +41,5 @@ This thesis argues that next-generation AI data-center power architecture is inh
 - [[agentic-utilities]] tracks downstream internet/inference infrastructure once compute is deployed.
 - [[wolfspeed]] and [[axcelis-technologies]] are concrete wide-bandgap/process-tool case studies for this power thesis.
 - [[rating-ai-supply-chain-bottlenecks]] adds the grid-side solid-state-transformer angle.
+- [[high-voltage-low-competence]] adds a much more explicit vendor-quality and device-ranking layer.
+- [[infineon]], [[navitas]], [[texas-instruments]], [[stmicroelectronics]], and [[onsemi]] extend the company layer around this power thesis.

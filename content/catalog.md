@@ -5,8 +5,8 @@ publish: true
 
 # Catalog
 
-Last updated: 2026-05-15
-Total pages: 282
+Last updated: 2026-05-21
+Total pages: 289
 
 ## Entities
 - [[academy-sports-outdoors]] — Academy Sports is presented as a regionally advantaged sporting-goods retailer that could benefit from the World Cup through its strong footprint in the American South, especially Texas, where youth-soccer participation and event spillover may reinforce demand.
@@ -113,6 +113,7 @@ Total pages: 282
 - [[hensoldt]] — Hensoldt appears in the basket as a defense-electronics and sensor name tied to the rearmament side of the shipbuilding trade.
 - [[hexcel]] — Hexcel appears in the Space Supply Chain basket under The New Shipbuilders, linking advanced materials and aerospace structures to the orbital-manufacturing thesis.
 - [[himax]] — Himax is presented as an underfollowed legacy display-driver company with optionality in co-packaged optics through micro-lens arrays, prisms, and FAU-related manufacturing, plus possible smart-glasses upside.
+- [[infineon]] — Infineon is presented in the new power-semis article as the broad silicon-carbide quality leader across multiple voltage classes, with especially strong standing in 650V SiC, 1200V SiC, and 2000V-class discrete devices.
 - [[humana]] — Humana (HUM US) appears in the report as a concrete company expression of conditional on gop losing, tying the name to the managed-care and health-policy setup tied to a weaker Republican outcome.
 - [[huntington-ingalls]] — Huntington Ingalls is one of the most direct public-market expressions of the naval-capacity thesis because its franchise is tightly linked to US naval shipbuilding and maintenance.
 - [[hyphen]] — Hyphen appears in the report as a notable private or non-core-listed company linked to slop bowl economics, making it relevant to the restaurant-automation and low-cost food-economics setup.
@@ -163,10 +164,12 @@ Total pages: 282
 - [[molina]] — Molina Healthcare (MOH US) appears in the report as a concrete company expression of conditional on gop losing, tying the name to the managed-care and health-policy setup tied to a weaker Republican outcome.
 - [[moore-threads]] — Moore Threads appears in the report as a notable private or non-core-listed company linked to china trades, making it relevant to the basket of anti-involution, logistics, property-service, lifestyle, and domestic-tech names tied to a changing China setup.
 - [[murata-manufacturing]] — Murata Manufacturing (6981 JP) appears in the report as a concrete company expression of inference on device, tying the name to the view that local and edge inference will matter as much as cloud inference in the next phase of AI adoption.
+- [[navitas]] — Navitas is framed in the article as one of the strongest public GaN exposures, especially in 650V-class devices with integrated driver and protection features, but as materially less competitive in SiC than its marketing suggests.
 - [[namics]] — Namics appears in the report as a notable private or non-core-listed company linked to ai materials, making it relevant to the substrate, PCB, and specialty-material layer that quietly enables AI hardware scaling.
 - [[national-vision-holdings]] — National Vision Holdings (EYE US) appears in the report as a concrete company expression of bread and circuses, tying the name to the view that lower-income relief and event spending can unlock selective consumer splurge behavior.
 - [[nerdwallet-company]] — NerdWallet is treated as a consumer-finance marketplace and lead-gen platform with upside to stronger insurance marketing spend and resilient high-intent traffic.
 - [[northrop-grumman]] — Northrop Grumman appears in the space-defense sleeve as a large-cap contractor tied to strategic and orbital defense architecture.
+- [[onsemi]] — onsemi appears in the wiki as one of the diversified power-semiconductor suppliers whose EV-linked capacity can be repurposed into AI infrastructure, with the new article placing it in the second tier of 650V silicon-carbide quality behind Infineon and STMicroelectronics.
 - [[nvidia]] — Nvidia is the central platform company tying together compute demand, rack-power transitions, and future optical architectures.
 - [[onemain-holdings]] — OneMain Holdings appears as a targeted personal-loan and subprime credit expression inside the liquidity basket.
 - [[op-bancorp]] — OP Bancorp (OPBK US) appears in the report as a concrete company expression of rate sensitive regional banks, tying the name to the rate-driven recovery thesis for smaller banks and related financial beneficiaries.
@@ -187,6 +190,7 @@ Total pages: 282
 - [[redwire]] — Redwire appears in the Space Supply Chain basket as a direct orbital-logistics and in-space-manufacturing infrastructure expression of the moonshot thesis.
 - [[resonac]] — Resonac is shown in the uploaded PDF as a focal AI-materials name whose portfolio spans semiconductor front-end gases and slurries, back-end packaging materials, and silicon-carbide-related device solutions, making it a concrete upstream expression of the AI materials thesis.
 - [[richemont]] — Richemont (CFR SW) appears in the report as a concrete company expression of the girlfriend index, tying the name to the cultural-consumption framework centered on female consumer momentum and aspirational brands.
+- [[rohm]] — ROHM appears in the article less as a direct public-market winner call and more as a practically useful silicon-carbide reference point because its public LTSpice files and application schematics make high-voltage power-topology analysis far easier to study.
 - [[robinhood]] — Robinhood (HOOD US) appears in the report as a concrete company expression of post-traumatic supply disorder, tying the name to the cyclical rebound framework built around industries that have already been through a severe supply-demand washout.
 - [[rocket-companies]] — Rocket Companies appears as a mortgage-originator beneficiary if lower US rates reawaken refinancing and consumer mortgage activity.
 - [[rocket-lab]] — Rocket Lab appears as a direct launch-and-space-systems beneficiary within the Space Supply Chain basket, making it one of the clearest market expressions of scaling orbital services.
@@ -202,6 +206,7 @@ Total pages: 282
 - [[sofi]] — SoFi (SOFI US) appears in the report as a concrete company expression of post-traumatic supply disorder, tying the name to the cyclical rebound framework built around industries that have already been through a severe supply-demand washout.
 - [[southern-copper]] — Southern Copper appears as another direct copper beneficiary of the source’s underinvestment thesis, offering a cleaner commodity-specific expression of supply scarcity than a broader miner.
 - [[sports-gear]] — Sports Gear is highlighted as a Taiwanese cleated-footwear manufacturer with contract exposure to major global brands, making it a less obvious but operationally direct way to express incremental World Cup-related soccer demand.
+- [[stmicroelectronics]] — STMicroelectronics is treated as a serious wide-bandgap contender whose current strength sits in silicon carbide, with the article ranking it close behind Infineon in 650V SiC and describing its next GaN part as potentially competitive once fully ready.
 - [[sqm]] — SQM (SQM US) appears in the report as a concrete company expression of post-traumatic supply disorder, tying the name to the cyclical rebound framework built around industries that have already been through a severe supply-demand washout.
 - [[sumitomo-bakelite]] — Sumitomo Bakelite (4203 JP) appears in the report as a concrete company expression of ai materials, tying the name to the substrate, PCB, and specialty-material layer that quietly enables AI hardware scaling.
 - [[sumitomo-electric]] — Sumitomo Electric appears in the indium-phosphide chain as a Japanese substrate and laser-manufacturing participant tied to tightening AI optics capacity.
@@ -211,6 +216,7 @@ Total pages: 282
 - [[taalas]] — Taalas appears in the report as a notable private or non-core-listed company linked to agentic utilities, making it relevant to the idea that always-on agents create a new software utility layer and new bottlenecks.
 - [[taiyo-hd]] — Taiyo HD (4626 JP) appears in the report as a concrete company expression of ai materials, tying the name to the substrate, PCB, and specialty-material layer that quietly enables AI hardware scaling.
 - [[telecom-italia]] — Telecom Italia appears in the levered-duration sleeve as a debt-heavy European telecom expression of the macro divergence trade.
+- [[texas-instruments]] — Texas Instruments already mattered in the wiki as a diversified analog-and-power name showing pricing discipline during the AI power upcycle, and the new article strengthens that profile by ranking TI as a leader in 650V GaN because of integrated driver and protection features.
 - [[textron]] — Textron appears in the New Shipbuilders sleeve as an aerospace-and-industrial manufacturing beneficiary of broader space-supply-chain investment.
 - [[tfi-international]] — TFI International (TFII US) appears in the report as a concrete company expression of post-traumatic supply disorder, tying the name to the cyclical rebound framework built around industries that have already been through a severe supply-demand washout.
 - [[thyssenkrupp-marine-systems]] — Thyssenkrupp Marine Systems appears as a relatively pure-play shipbuilding and naval-capacity beneficiary within the source’s argument that strategic maritime industrial capacity is becoming scarce and newly valuable again.
@@ -288,6 +294,7 @@ Total pages: 282
 - [[conditional-on-gop-losing]] — This is a specific expression of the House-flip thesis centered on Medicaid managed care, especially [[molina-healthcare]], with [[centene]] and [[oscar-health]] as lower-conviction or higher-beta basket additions.
 - [[dovish-fed-hawkish-ecb]] — This section explores a rare policy divergence scenario in which the Fed eases faster than the ECB.
 - [[jumia]] — This section revisits Jumia as a high-risk, high-optionalitiy African e-commerce platform with MELI-style narrative potential.
+- [[high-voltage-low-competence]] — This article is a deep, opinionated walkthrough of high-voltage power semiconductors for AI data centers and grid infrastructure, adding a vendor-by-vendor competitive map across SiC and GaN.
 - [[long-boeing-short-airbus]] — This pair trade argues that Boeing’s operational base is so depressed that even partial normalization can create asymmetric upside, while Airbus carries higher expectations.
 - [[long-cocoa]] — This macro trade leans into the possibility that tight cocoa fundamentals and strong trend behavior continue longer than investors assume.
 - [[long-european-utilities]] — This trade ties European utilities to gas, LNG, and regional power-market dynamics rather than to a simple defensive-equity narrative.

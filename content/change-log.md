@@ -545,3 +545,23 @@ publish: true
   - Promoted the interview's named InP chain participants into first-class entity pages instead of leaving them as raw-source mentions.
   - Extended the optics thesis to cover laser capacity, epitaxy, substrates/materials, and silicon-photonics foundry capacity.
   - Total tracked pages increased to 287.
+
+## [2026-05-21] ingest | High Voltage, Low Competence
+- Raw source created:
+  - raw/articles/high-voltage-low-competence.md
+- Wiki pages created:
+  - summaries/high-voltage-low-competence.md
+  - entities/infineon.md
+  - entities/navitas.md
+  - entities/onsemi.md
+  - entities/stmicroelectronics.md
+  - entities/texas-instruments.md
+  - entities/rohm.md
+- Wiki pages updated:
+  - concepts/ai-power-supply-chain-inheritance.md
+  - entities/wolfspeed.md
+  - index.md
+- Notes:
+  - Added a more explicit SiC-versus-GaN competitive map, with company-level profiles for newly recurring power-semi names.
+  - Extended the existing AI power thesis from “capacity inheritance” toward a quality-and-integration framework covering efficiency, driver protection, and solid-state-transformer optionality.
+  - Total tracked pages increased to 289.
